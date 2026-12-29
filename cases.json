@@ -1,0 +1,31 @@
+{
+  "_about": "Controller test cases. Initial angle = pi + offset_rad. Each case may change one plant parameter or add one pulse (see params.json, 'pulses'). held_out_wider_angle is the thesis case 'legacy wider start'.",
+  "training": [
+    {"id": "train_positive", "offset_rad": 0.3, "omega_rad_s": 0.0},
+    {"id": "train_negative", "offset_rad": -0.3, "omega_rad_s": 0.0},
+    {"id": "train_velocity", "offset_rad": 0.0, "omega_rad_s": 0.5}
+  ],
+  "training_pulse": "base",
+  "diagnostics": [
+    {"id": "exposed_positive", "offset_rad": 0.5, "omega_rad_s": -0.2},
+    {"id": "exposed_negative", "offset_rad": -0.5, "omega_rad_s": 0.2}
+  ],
+  "diagnostic_pulse": "base",
+  "illustrative": [
+    {"id": "nominal_near_upright", "offset_rad": 0.3, "omega_rad_s": 0.0, "pulse": null, "change": {}},
+    {"id": "held_out_wider_angle", "offset_rad": -0.5, "omega_rad_s": 0.2, "pulse": null, "change": {}},
+    {"id": "disturbance_pulse", "offset_rad": 0.3, "omega_rad_s": 0.0, "pulse": "positive", "change": {}},
+    {"id": "heavier_mass", "offset_rad": 0.3, "omega_rad_s": 0.0, "pulse": null, "change": {"mass": 1.2}}
+  ],
+  "grid_offsets_rad": [-0.6, -0.4, -0.2, 0.2, 0.4, 0.6],
+  "grid_omegas_rad_s": [-0.4, 0.0, 0.4],
+  "grid_variants": [
+    {"id": "nominal", "pulse": null, "change": {}},
+    {"id": "mass_low", "pulse": null, "change": {"mass": 0.8}},
+    {"id": "mass_high", "pulse": null, "change": {"mass": 1.2}},
+    {"id": "damping_low", "pulse": null, "change": {"damping": 0.04}},
+    {"id": "damping_high", "pulse": null, "change": {"damping": 0.12}},
+    {"id": "pulse_positive", "pulse": "positive", "change": {}},
+    {"id": "pulse_negative", "pulse": "negative", "change": {}}
+  ]
+}
