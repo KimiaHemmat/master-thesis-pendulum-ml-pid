@@ -62,3 +62,11 @@ All generated CSVs, tables, and figures will be saved in the `out/` directory.
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+---
+
+## Author
+
+**Kimia Hemmat** — Automation & Control Engineering, Machine Learning, Biotechnology
+
+Portfolio: https://kimiahemmat.github.io
