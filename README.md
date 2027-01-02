@@ -27,7 +27,7 @@ This repository implements a torque-actuated nonlinear pendulum simulation bench
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/KimiaHemmat/master-thesis-pendulum-ml-pid.git](https://github.com/KimiaHemmat/master-thesis-pendulum-ml-pid.git)
+git clone https://github.com/KimiaHemmat/master-thesis-pendulum-ml-pid.git
 cd master-thesis-pendulum-ml-pid
 ```
 
@@ -56,6 +56,14 @@ python 07_thesis_figures.py
 ```
 
 All generated CSVs, tables, and figures will be saved in the `out/` directory.
+
+---
+
+## How to Cite
+
+If you use this code in your work, please cite it as:
+
+> Hemmat, K. (2027). *Nonlinear Pendulum Control and ML-Based State Prediction* [Code]. GitHub. https://github.com/KimiaHemmat/master-thesis-pendulum-ml-pid
 
 ---
 
